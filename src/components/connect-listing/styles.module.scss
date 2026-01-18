@@ -1,0 +1,49 @@
+@import '/src/themes/colors/colors.scss';
+
+.heading {
+    color: $darkCharcoal;
+    font-feature-settings: 'clig'off, 'liga'off;
+    font-family: Poppins;
+    font-size: 1.25rem;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 2rem;
+
+}
+
+.min_width {
+    min-width: 10rem;
+}
+
+.no_data {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+    flex-direction: column;
+    width: 29.5rem;
+    margin: auto;
+
+    .spin {
+        display: flex !important;
+        justify-content: center !important;
+        align-items: center !important;
+
+
+    }
+}
+
+.description {
+    text-align: center;
+    color: $greyText;
+    display: flex;
+}
+
+.truncate {
+    display: inline-block;
+    max-width: 12rem;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    vertical-align: bottom;
+}

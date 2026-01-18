@@ -1,0 +1,69 @@
+@import '/src/themes/colors/colors.scss';
+
+
+
+.div {
+    display: flex;
+    height: 1.25rem;
+    padding: 0.5rem;
+    align-items: flex-start;
+    gap: 0.25rem;
+    border-radius: 0.25rem;
+
+    .African_American {
+        background: linear-gradient(268deg, rgba(0, 234, 94, 0.60) -2.88%, rgba(14, 169, 0, 0.60) 90.73%);
+    }
+
+    .Native_American {
+        background: linear-gradient(180deg, #A0FF66 0%, #47FFB2 100%);
+    }
+
+    .Hispanic_American {
+        background: linear-gradient(180deg, #FFC266 0%, #FF7C6A 100%);
+    }
+
+    .Asia_Pacific_American {
+        background: linear-gradient(180deg, #FFDC99 0%, #FDAF77 100%);
+    }
+
+    .Unknown_Minority {
+        background: linear-gradient(269deg, #FFD600 3.6%, #BCFF68 98.55%);
+    }
+
+    .Women_Owned {
+        background: linear-gradient(90deg, #FA6CCA 0%, #FF89C9 100%);
+    }
+
+    .LGBTQ {
+        background: linear-gradient(269deg, rgba(255, 67, 67, 0.40) -8.06%, rgba(255, 140, 4, 0.40) 12.48%, rgba(243, 224, 53, 0.40) 36.91%, rgba(86, 221, 3, 0.40) 59.11%, rgba(22, 43, 232, 0.40) 81.88%, rgba(255, 0, 199, 0.40) 102.97%);
+    }
+
+    .Disabled_Veteran {
+        background: linear-gradient(269deg, #77EFFF -14.41%, #0085FF 127.74%);
+    }
+
+    .Multi_Diversity {
+        background: linear-gradient(222deg, #2B8878 8.24%, #4DC1B8 98.01%);
+    }
+
+
+    .serviceCategory {
+        background: $primaryGradient;
+    }
+
+}
+
+
+
+.text_styles {
+    color: $darkCharcoal;
+    font-feature-settings: 'clig'off, 'liga'off;
+    /* Body/Default */
+    font-family: Poppins;
+    font-size: 0.75rem;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 1rem;
+    display: flex;
+    text-align: center;
+}

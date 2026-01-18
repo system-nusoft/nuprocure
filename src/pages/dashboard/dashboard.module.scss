@@ -1,0 +1,89 @@
+@import '/src/themes/colors/colors.scss';
+
+.heading {
+    margin-top: 1rem;
+    font-size: 1.25rem;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 2rem;
+    font-family: Poppins;
+    color: $secondary;
+}
+
+
+.card_box {
+    border-radius: 0.3rem;
+    border: 0.063rem solid $borderColor;
+    padding: 0.8rem;
+    margin-bottom: 0.8rem;
+}
+
+.helper_card_heading {
+    font-family: Poppins;
+    font-size: 1rem;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 1.5rem;
+}
+
+.helper_inner_heading {
+    font-family: Poppins;
+    font-size: 0.8rem;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 1.5rem;
+    margin-right: 0.5rem;
+}
+
+.helper_inner_text {
+    font-family: Poppins;
+    font-size: 0.7rem;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 1rem;
+    color: $greyLabel;
+}
+
+.notification_heading {
+    font-family: Poppins;
+    font-size: 0.8rem;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 1.5rem;
+}
+
+.notification_inner_heading {
+    font-family: Poppins;
+    font-size: 0.7rem;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 1.25rem;
+}
+
+.notification_inner_text {
+    font-family: Poppins;
+    font-size: 0.6rem;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 0.8rem;
+    color: $greyLabel;
+}
+
+.notification_time {
+    font-family: Poppins;
+    font-size: 0.6rem;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 1rem;
+    margin-top: 0.8rem;
+    color: $disabledText;
+}
+
+.notification_box_height {
+    height: 90%;
+}
+
+.small_icon {
+    width: 1.5rem;
+    height: 1.5rem;
+}

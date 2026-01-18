@@ -1,0 +1,14 @@
+@import '/src/themes/colors/colors.scss';
+
+.background {
+    background-blend-mode: lighten;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.auth_bg_image {
+    background-image: url('../../assets/images/AuthIllustration.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}

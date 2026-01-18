@@ -1,0 +1,49 @@
+@import '/src/themes/colors/colors.scss';
+
+
+
+.text {
+    font-family: Poppins;
+    font-size: 0.75rem;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 1.25rem;
+    color: $white;
+}
+
+.non_active_text {
+    font-family: Poppins;
+    font-size: 0.7rem;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 1rem;
+}
+
+.selected_btn {
+    background: $primaryGradient;
+}
+
+.notification_div {
+    position: absolute;
+    top: -0.8rem;
+    right: -0.7rem;
+    background-color: $notificationBg;
+    color: $white;
+    border-radius: 100%;
+    padding: 0rem 0.375rem;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: $darkCharcoal;
+    z-index: 1;
+
+    .text_styles {
+        font-size: 0.825rem;
+        font-family: Poppins;
+        font-style: normal;
+        font-weight: 600;
+        margin-left: 0.05rem;
+        line-height: 1rem;
+        color: $darkCharcoal;
+        margin-top: 0.1rem;
+    }
+}

@@ -1,0 +1,137 @@
+@import '/src/themes/colors/colors.scss';
+
+.simple_card_div {
+    border: 0.063rem solid $borderColor;
+    padding: 0.7rem;
+    display: flex;
+    border-radius: 0.5rem;
+    flex-direction: column;
+    height: 100%;
+    position: relative;
+    z-index: 1;
+
+    .price {
+        color: $cardText;
+        font-feature-settings: 'clig' off, 'liga' off;
+        font-family: Poppins;
+        font-size: 1rem;
+        font-style: normal;
+        font-weight: 600;
+        line-height: 1.5rem;
+        padding-bottom: 0.4rem;
+    }
+
+    .heading {
+        font-family: Poppins;
+        font-size: 0.8rem;
+        font-style: normal;
+        font-weight: 600;
+        line-height: 1.25rem;
+        color: $greyLabel;
+    }
+
+    .text {
+        font-family: Poppins;
+        font-size: 0.6rem;
+        font-style: normal;
+        font-weight: 400;
+        line-height: 0.8rem;
+        color: $greyLabel;
+    }
+}
+
+.blue_card_div {
+    padding: 0.7rem;
+    background: $lightSkyBlue;
+    display: flex;
+    border: 0.063rem solid $skyBlue;
+    flex-direction: column;
+    height: 100%;
+    position: relative;
+    z-index: 1;
+    overflow: hidden;
+
+    .price {
+        color: $cardText;
+        font-feature-settings: 'clig' off, 'liga' off;
+        font-family: Poppins;
+        font-size: 1rem;
+        font-style: normal;
+        font-weight: 600;
+        line-height: 1.5rem;
+        padding-bottom: 0.4rem;
+        color: $skyBlue;
+    }
+
+    .heading {
+        font-family: Poppins;
+        font-size: 0.8rem;
+        font-style: normal;
+        font-weight: 600;
+        line-height: 1.25rem;
+        color: $greyLabel;
+    }
+
+    .text {
+        font-family: Poppins;
+        font-size: 0.6rem;
+        font-style: normal;
+        font-weight: 400;
+        line-height: 0.8rem;
+        color: $greyLabel;
+    }
+
+    .absolute_div {
+        position: absolute;
+        right: 0rem;
+        z-index: -1
+    }
+}
+
+.orange_card_div {
+    overflow: hidden;
+    padding: 0.7rem;
+    background: $lightOrange;
+    display: flex;
+    border: 0.063rem solid $orange;
+    flex-direction: column;
+    height: 100%;
+    position: relative;
+    z-index: 1;
+
+    .price {
+        color: $cardText;
+        font-feature-settings: 'clig' off, 'liga' off;
+        font-family: Poppins;
+        font-size: 1rem;
+        font-style: normal;
+        font-weight: 600;
+        line-height: 1.5rem;
+        padding-bottom: 0.4rem;
+        color: $orange;
+    }
+
+    .heading {
+        font-family: Poppins;
+        font-size: 0.8rem;
+        font-style: normal;
+        font-weight: 600;
+        line-height: 1.25rem;
+        color: $greyLabel;
+    }
+
+    .text {
+        font-family: Poppins;
+        font-size: 0.6rem;
+        font-style: normal;
+        font-weight: 400;
+        line-height: 0.8rem;
+        color: $greyLabel;
+    }
+
+    .absolute_div {
+        position: absolute;
+        right: 0rem;
+        z-index: -1
+    }
+}

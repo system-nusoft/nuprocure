@@ -1,0 +1,31 @@
+@import '/src/themes/colors/colors.scss';
+
+
+.background {
+    background:
+        linear-gradient(180deg, $themeBlueDark 0%, $themeBlueLight 100%), url('./../../../assets/svg/backgroundLeaf.svg');
+    background-blend-mode: lighten;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    .password_helper_text {
+        color: $taleGreenText;
+        font-feature-settings: 'clig'off, 'liga'off;
+        font-family: Poppins;
+        font-size: 0.75rem;
+        font-style: normal;
+        font-weight: 400;
+        line-height: 1rem;
+        margin-top: 0.4rem;
+    }
+
+    .heading {
+        color: $taleGreenText;
+        font-feature-settings: 'clig'off, 'liga'off;
+        font-family: Poppins;
+        font-size: 1rem;
+        font-style: normal;
+        font-weight: 600;
+        line-height: normal;
+    }
+}

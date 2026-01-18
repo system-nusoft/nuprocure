@@ -1,0 +1,51 @@
+@import '../../themes/colors/colors.scss';
+
+.table_wrapper {
+    text-transform: capitalize;
+    border: 0.063rem solid $borderColor;
+    border-radius: 0.4rem;
+    cursor: pointer;
+
+
+    .table_header_text {
+        font-family: Poppins;
+        font-size: 0.75rem;
+        font-style: normal;
+        font-weight: 400;
+        line-height: 0.8rem;
+        color: black;
+
+    }
+
+    .table_header_text_email {
+        font-family: Poppins;
+        font-size: 0.75rem;
+        font-style: normal;
+        font-weight: 400;
+        line-height: 0.8rem;
+        color: black;
+        text-transform: lowercase;
+    }
+
+    .unselected_row {
+        background-color: $white;
+    }
+
+    .table_button {
+        border-width: 0rem;
+        box-shadow: none;
+        padding: 0rem;
+    }
+
+    .add_new_user_tr {
+        color: $darkDisabled;
+        text-align: center;
+        font-feature-settings: 'clig'off, 'liga'off;
+        font-family: Poppins;
+        font-size: 0.75rem;
+        font-style: normal;
+        font-weight: 500;
+        line-height: 1.25rem;
+    }
+
+}

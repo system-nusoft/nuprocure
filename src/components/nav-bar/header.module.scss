@@ -1,0 +1,44 @@
+@import '/src/themes/colors/colors.scss';
+
+.header_container {
+  padding: 0.75rem 2rem 0.75rem 1rem;
+
+  .img {
+    height: 2rem;
+    width: 11.533rem;
+    cursor: pointer;
+  }
+
+  .heading_text {
+    font-family: Poppins;
+    font-size: 0.7rem;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 1rem;
+  }
+
+  .logo_heading {
+    font-family: Poppins;
+    font-size: 0.62rem;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 0.8rem;
+    color: $greyLabel;
+  }
+
+  .logout_text {
+    font-family: Poppins;
+    font-size: 0.75rem;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 1.2rem;
+    margin-left: 0.4rem;
+  }
+
+  .dropdown_item.active,
+  .dropdown_item:active {
+    background-color: $background;
+    color: $white;
+  }
+
+}

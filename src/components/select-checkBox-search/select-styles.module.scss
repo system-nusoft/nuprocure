@@ -1,0 +1,40 @@
+@import '/src/themes/colors/colors.scss';
+
+.form {
+    margin-bottom: 0%;
+
+    .form_label {
+        font-family: Poppins;
+        font-size: 0.75rem;
+        font-weight: 400;
+        line-height: 1rem;
+        margin-bottom: -1rem;
+        color: $greyLabel
+    }
+
+    .drop_down_text {
+        color: $darkDisabled;
+        font-feature-settings: 'clig'off, 'liga'off;
+        font-family: Poppins;
+        font-size: 0.75rem;
+        font-style: normal;
+        font-weight: 400;
+        line-height: 1rem;
+
+    }
+}
+
+.list_div {
+    padding: 1rem;
+
+    .heading {
+        color: $greyLabel;
+        font-feature-settings: 'clig'off, 'liga'off;
+        font-family: Poppins;
+        font-size: 1rem;
+        font-style: normal;
+        font-weight: 600;
+        line-height: 1.5rem;
+
+    }
+}

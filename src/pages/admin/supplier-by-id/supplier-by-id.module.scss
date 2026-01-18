@@ -1,0 +1,91 @@
+@import '/src/themes/colors/colors.scss';
+
+.heading {
+    margin-top: 1rem;
+    font-size: 1.2rem;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 2rem;
+    font-family: Poppins;
+}
+
+.box_styles {
+
+    &::-webkit-scrollbar {
+        display: none;
+    }
+
+    .box_heading {
+        font-family: Poppins;
+        font-size: 0.8rem;
+        font-style: normal;
+        font-weight: 600;
+        line-height: 1.5rem;
+    }
+
+    .main_field_divider {
+        margin-bottom: 0rem;
+    }
+
+    .field_divider {
+        margin-top: 0rem;
+        margin-bottom: 0rem;
+    }
+
+    .pdf_text {
+        font-family: Poppins;
+        font-size: 0.6rem;
+        font-style: normal;
+        font-weight: 400;
+        line-height: 1rem;
+        color: $white;
+        display: flex;
+        position: absolute;
+        top: 1.9rem;
+        left: 1.24rem;
+    }
+
+    .title {
+        font-family: Poppins;
+        font-size: 0.7rem;
+        font-style: normal;
+        font-weight: 400;
+        line-height: 1rem;
+        color: $greyLabel;
+        padding-top: 0.6rem;
+        padding-bottom: 0.6rem;
+    }
+
+    .title_text {
+        font-family: Poppins;
+        font-size: 0.7rem;
+        font-style: normal;
+        font-weight: 400;
+        line-height: 1rem;
+        color: $darkCharcoal;
+        padding-top: 0.6rem;
+        padding-bottom: 0.6rem;
+    }
+
+    .attachment_title {
+        color: $lightBlueLabel;
+        font-feature-settings: 'clig'off, 'liga'off;
+        font-family: Poppins;
+        font-size: 0.7rem;
+        font-style: normal;
+        font-weight: 400;
+        line-height: 1.2rem;
+    }
+
+    .attachment_size_text {
+        color: $darkDisabled;
+        font-feature-settings: 'clig'off, 'liga'off;
+        font-family: Poppins;
+        font-size: 0.6rem;
+        font-style: normal;
+        font-weight: 400;
+        line-height: 1rem;
+    }
+
+
+}

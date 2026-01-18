@@ -1,0 +1,60 @@
+@import '/src/themes/colors/colors.scss';
+
+.heading {
+    color: $darkCharcoal;
+    font-feature-settings: 'clig'off, 'liga'off;
+    font-family: Poppins;
+    font-size: 1.25rem;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 2rem;
+
+}
+
+
+.anchor_tag_style {
+    height: 4rem;
+    width: 4rem;
+    border-width: 0.1rem;
+    border-color: $lightGray;
+    border-style: solid;
+}
+
+.img_tag {
+    height: 4rem;
+    width: 4rem;
+    border-width: 0.1rem;
+    border-color: $lightGray;
+    border-style: solid;
+    object-fit: cover;
+}
+
+.label_font {
+    color: $greyLabel;
+    font-feature-settings: 'clig'off, 'liga'off;
+    font-family: Poppins;
+    font-size: 0.75rem;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 1rem;
+}
+
+.desc_heading {
+    color: $darkDisabled;
+    font-feature-settings: 'clig'off, 'liga'off;
+    font-family: Poppins;
+    font-size: 1rem;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 1.5rem;
+}
+
+.desc_font {
+    color: $darkCharcoal;
+    font-feature-settings: 'clig'off, 'liga'off;
+    font-family: Poppins;
+    font-size: 0.75rem;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 1rem;
+}

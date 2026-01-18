@@ -1,0 +1,89 @@
+@import '/src/themes/colors/colors.scss';
+@import '/src/themes/mixins/mixins.scss';
+@import '/src/themes//breakpoints/breakpoints.scss';
+
+.box {
+    flex-direction: column;
+    overflow-x: hidden;
+    overflow-y: auto;
+    width: 95%;
+
+    .tabs_heading {
+        color: $darkCharcoal;
+        font-feature-settings: 'clig'off, 'liga'off;
+        font-family: Poppins;
+        font-size: 0.87rem;
+        font-style: normal;
+        font-weight: 600;
+        line-height: 1.5rem;
+        text-transform: capitalize;
+    }
+
+    .field_heading {
+        color: $greyLabel;
+        font-feature-settings: 'clig'off, 'liga'off;
+        font-family: Poppins;
+        font-size: 0.77rem;
+        font-style: normal;
+        font-weight: 600;
+        line-height: 1.5rem;
+        text-transform: capitalize;
+    }
+
+    .profile_form {
+        align-self: start;
+        flex: 1 0 0;
+        margin-top: 5%;
+
+
+        .profile_image {
+            width: 6rem;
+            height: 6rem;
+            border-radius: 6.25rem;
+            background: $borderColor;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            overflow: hidden;
+        }
+    }
+
+    .label_div {
+
+        margin-top: -0.2rem;
+        margin-bottom: -1rem;
+
+        .form_label {
+            font-family: Poppins;
+            font-size: 0.75rem;
+            font-style: normal;
+            font-weight: 400;
+            line-height: 1rem;
+            color: $greyLabel
+        }
+    }
+
+    .form_label {
+        font-family: Poppins;
+        font-size: 0.75rem;
+        font-weight: 400;
+        line-height: 1rem;
+        margin-bottom: -1rem;
+        color: $greyLabel
+    }
+
+    .form_field {
+        width: 15.5rem;
+    }
+
+    .password_text {
+        font-family: Poppins;
+        font-size: 0.68rem;
+        font-style: normal;
+        font-weight: 400;
+        line-height: 0.87rem;
+        color: $disabledBorder;
+    }
+
+
+}

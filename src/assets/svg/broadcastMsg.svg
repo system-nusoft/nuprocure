@@ -1,0 +1,16 @@
+<svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <g id="Icon">
+        <path id="Vector"
+            d="M16.5938 7.34125V4.40625C16.5938 4.15761 16.495 3.91915 16.3192 3.74334C16.1433 3.56752 15.9049 3.46875 15.6562 3.46875H4.40625C4.15761 3.46875 3.91915 3.56752 3.74334 3.74334C3.56752 3.91915 3.46875 4.15761 3.46875 4.40625V14.7188C3.46875 14.9674 3.56752 15.2058 3.74334 15.3817C3.91915 15.5575 4.15761 15.6562 4.40625 15.6562H7.32063"
+            stroke="#A5B9C9" stroke-width="1.24" stroke-linecap="round" stroke-linejoin="round" />
+        <path id="Vector_2" d="M3.46875 6.28125H16.5938" stroke="#A5B9C9" stroke-width="1.24"
+            stroke-linecap="round" stroke-linejoin="round" />
+        <path id="Vector_3"
+            d="M9.71875 14.7188H10.9688V17.5312L13.7812 14.7188H16.9062C17.072 14.7188 17.231 14.6529 17.3482 14.5357C17.4654 14.4185 17.5312 14.2595 17.5312 14.0938V9.71875C17.5312 9.55299 17.4654 9.39402 17.3482 9.27681C17.231 9.1596 17.072 9.09375 16.9062 9.09375H9.71875C9.55299 9.09375 9.39402 9.1596 9.27681 9.27681C9.1596 9.39402 9.09375 9.55299 9.09375 9.71875V14.0938C9.09375 14.2595 9.1596 14.4185 9.27681 14.5357C9.39402 14.6529 9.55299 14.7188 9.71875 14.7188Z"
+            stroke="#A5B9C9" stroke-width="1.24" stroke-linecap="round" stroke-linejoin="round" />
+        <path id="Vector_4" d="M10.9688 10.9688H15.6562" stroke="#A5B9C9" stroke-width="1.24"
+            stroke-linecap="round" stroke-linejoin="round" />
+        <path id="Vector_5" d="M10.9688 12.8438H15.6562" stroke="#A5B9C9" stroke-width="1.24"
+            stroke-linecap="round" stroke-linejoin="round" />
+    </g>
+</svg>

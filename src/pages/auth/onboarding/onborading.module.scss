@@ -1,0 +1,60 @@
+@import '/src/themes/colors/colors.scss';
+
+.heading {
+    font-family: Poppins;
+    font-size: 1.25rem;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 2rem;
+}
+
+.pending_approval {
+    font-family: Poppins;
+    font-size: 1rem;
+    font-style: normal;
+    font-weight: 600;
+    line-height: normal;
+    color: $darkCharcoal;
+}
+
+.approval_desc {
+    font-family: Poppins;
+    font-size: 0.75rem;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 1rem;
+    color: $greyLabel;
+    padding-top: 0.5rem;
+}
+
+.remove_margin_top {
+    margin-top: -0.5rem;
+}
+
+.divider {
+    margin-top: 0rem;
+    margin-bottom: 0.5rem;
+}
+
+.collapse {
+    background: $white;
+}
+
+
+.approval_image {
+    height: 11.891rem;
+    width: 19.092rem;
+    object-fit: cover;
+}
+
+.error_Fields {
+    font-weight: 600;
+    font-size: 0.8rem;
+    font-family: Poppins;
+
+    .desc {
+        font-weight: 500;
+        font-size: 0.8rem;
+        font-family: Poppins;
+    }
+}

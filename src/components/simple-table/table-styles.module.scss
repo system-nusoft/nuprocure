@@ -1,0 +1,66 @@
+@import '../../themes/colors/colors.scss';
+
+.table_wrapper {
+
+    text-transform: capitalize;
+    border: 0.063rem solid $borderColor;
+    border-radius: 0.4rem;
+    cursor: pointer;
+
+
+    .table_header_text {
+        font-family: Poppins;
+        font-size: 0.75rem;
+        font-style: normal;
+        font-weight: 400;
+        line-height: 0.8rem;
+        color: black;
+
+    }
+
+    .unselected_row {
+        background-color: $white;
+    }
+
+    .table_button {
+        border-width: 0rem;
+        box-shadow: none;
+        padding: 0rem;
+    }
+
+}
+
+.heading {
+    color: $darkCharcoal;
+    font-feature-settings: 'clig'off, 'liga'off;
+    font-family: Poppins;
+    font-size: 1.25rem;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 2rem;
+
+}
+
+.no_data {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+    flex-direction: column;
+    width: 29.5rem;
+    margin: auto;
+
+    .spin {
+        display: flex !important;
+        justify-content: center !important;
+        align-items: center !important;
+
+
+    }
+}
+
+.description {
+    text-align: center;
+    color: $greyText;
+    display: flex;
+}

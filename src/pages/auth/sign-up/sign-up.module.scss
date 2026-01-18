@@ -1,0 +1,33 @@
+@import '/src/themes/colors/colors.scss';
+
+.selected_text_color {
+    font-family: Poppins;
+    font-size: 1rem;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 1rem;
+    color: $primary;
+}
+
+.unselected_text_color {
+    font-family: Poppins;
+    font-size: 1rem;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 1rem;
+    color: $darkGray;
+}
+
+.password_helper_text {
+    font-family: Poppins;
+    font-size: 0.68rem;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 0.87rem;
+    color: $disabledBorder;
+    margin-top: 0.4rem;
+}
+
+.signup_field_width {
+    width: 29rem;
+}

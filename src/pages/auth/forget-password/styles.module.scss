@@ -1,0 +1,39 @@
+@import '../../../themes/colors/colors.scss';
+
+.parah {
+    font-family: Poppins;
+    font-size: 1rem;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    color: $talePrimaryLight;
+    margin-bottom: 1rem;
+}
+
+.title {
+    font-family: Poppins;
+    font-size: 1.25rem;
+    font-style: normal;
+    font-weight: 600;
+    line-height: normal;
+    color: $taleGreenText;
+    margin-top: 1rem;
+}
+
+.signup_text {
+    color: $taleGreenText;
+    font-feature-settings: 'clig'off, 'liga'off;
+    font-family: Poppins;
+    font-size: 1rem;
+    font-style: normal;
+    font-weight: 600;
+    line-height: normal;
+}
+
+.forgot_pass_field_width {
+    width: 30rem;
+}
+
+.forgot_pass_button_width {
+    width: 15rem;
+}

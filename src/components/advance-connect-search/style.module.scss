@@ -1,0 +1,72 @@
+@import '/src/themes/colors/colors.scss';
+
+
+
+.btn_class {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    .text_style {
+
+        color: $lightBlueLabel;
+        text-align: center;
+        font-feature-settings: 'clig'off, 'liga'off;
+        /* Component/Button Text */
+        font-family: Poppins;
+        font-size: 0.75rem;
+        font-style: normal;
+        font-weight: 500;
+        line-height: 1.25rem;
+        /* 166.667% */
+    }
+}
+
+.main_view {
+    border-radius: 0.25rem;
+    background: $white;
+    z-index: 3;
+    right: 2rem;
+    width: 25rem;
+    border-width: 0.1rem;
+    border-style: solid;
+    border-color: $borderColor;
+
+
+
+    .heading_view {
+        display: flex;
+        padding: 1rem 1rem 0rem 1rem;
+        align-items: flex-start;
+        align-self: stretch;
+        flex: 1 0 0;
+        justify-content: space-between;
+
+        .text {
+
+            color: $darkCharcoal;
+            font-family: Poppins;
+            font-size: 0.875rem;
+            font-style: normal;
+            font-weight: 600;
+            line-height: 1.75rem;
+        }
+
+
+        /* 200% */
+    }
+
+    .form_label {
+        font-family: Poppins;
+        font-size: 0.75rem;
+        font-weight: 400;
+        line-height: 1rem;
+        margin-bottom: -1rem;
+        color: $greyLabel
+    }
+
+    .search_view {
+        padding: 0rem 1rem;
+        gap: 1rem;
+    }
+}

@@ -1,0 +1,26 @@
+@import '/src/themes/colors/colors.scss';
+
+.category_box {
+    padding: 1rem;
+    gap: 1.5rem;
+    border-radius: 0.37rem;
+    border: 0.06rem solid $borderColor;
+    background: $white;
+    height: 12rem;
+
+    .heading {
+        color: $darkCharcoal;
+        font-feature-settings: 'clig' off, 'liga' off;
+        font-family: Poppins;
+        font-size: 1.25rem;
+        font-style: normal;
+        font-weight: 600;
+        line-height: 1.5rem;
+        overflow: hidden;
+        display: -webkit-box;
+        -webkit-line-clamp: 3;
+        -webkit-box-orient: vertical;
+        text-overflow: ellipsis;
+        /* 120% */
+    }
+}

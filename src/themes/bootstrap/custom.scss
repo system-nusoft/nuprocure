@@ -1,0 +1,19 @@
+@import '/src/themes/colors/colors.scss';
+@import "~bootstrap/scss/functions";
+@import "~bootstrap/scss/variables";
+@import "~bootstrap/scss/mixins";
+
+
+$theme-colors: map-merge($theme-colors, ('primary': $primary,
+        'light' :$white,
+        'background':$background,
+        'surface':$surface,
+        'tabSurface':$tabSurface,
+        'lightRed':$lightRed,
+        'lightSuccess': $lightSuccess,
+        'borderColor':$greyLabel,
+        'disabled' : $disabledBorder,
+        "lightBorder":$borderColor,
+        "greyLight":$grayLight));
+
+@import '~bootstrap/scss/bootstrap.scss';

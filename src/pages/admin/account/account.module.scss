@@ -1,0 +1,26 @@
+@import '/src/themes/colors/colors.scss';
+
+.heading {
+    font-size: 1.2rem;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 2rem;
+    font-family: Poppins;
+}
+
+.tabs_heading {
+    color: $darkCharcoal;
+    font-feature-settings: 'clig'off, 'liga'off;
+    font-family: Poppins;
+    font-size: 0.8rem;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 1.5rem;
+    text-transform: capitalize;
+    margin-left: 0.4rem;
+}
+
+
+.box_view {
+    overflow-y: auto;
+}

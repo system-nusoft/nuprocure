@@ -1,0 +1,36 @@
+@import '/src/themes/colors/colors.scss';
+
+.heading {
+    color: $darkCharcoal;
+    font-feature-settings: 'clig'off, 'liga'off;
+    font-family: Poppins;
+    font-size: 1rem;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 1.5rem;
+}
+
+.desc {
+    color: $darkDisabled;
+    font-feature-settings: 'clig'off, 'liga'off;
+    font-family: Poppins;
+    font-size: 0.75rem;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 1.12rem;
+}
+
+.label_div {
+
+    margin-top: -0.2rem;
+    margin-bottom: -1.2rem;
+
+    .form_label {
+        font-family: Poppins;
+        font-size: 0.75rem;
+        font-style: normal;
+        font-weight: 400;
+        line-height: 1rem;
+        color: $greyLabel
+    }
+}

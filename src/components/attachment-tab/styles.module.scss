@@ -1,0 +1,88 @@
+@import '/src/themes/colors/colors.scss';
+
+.attachment_div {
+
+    border: 0.1rem dashed $disabledBorder;
+
+    .upload_image_text {
+        position: absolute;
+        color: $white;
+        font-family: Poppins;
+        font-size: 0.5rem;
+        font-style: normal;
+        font-weight: 400;
+        line-height: 1rem;
+        display: flex;
+        top: 1.5rem;
+        left: 0.35rem;
+    }
+
+
+    .image_description {
+        font-family: Poppins;
+        font-size: 0.68rem;
+        font-style: normal;
+        font-weight: 400;
+        line-height: 1rem;
+        color: $darkDisabled;
+    }
+
+
+    .image_name_text {
+        color: $lightBlueLabel;
+        font-feature-settings: 'clig'off, 'liga'off;
+        font-family: Poppins;
+        font-size: 0.68rem;
+        font-style: normal;
+        font-weight: 400;
+        line-height: 1rem;
+        text-align: start;
+    }
+}
+
+
+.image_file_name {
+    font-family: Poppins;
+    color: $darkCharcoal;
+    font-size: 0.75rem;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 1.25rem;
+    padding-top: 0.7rem;
+    width: 7.5rem;
+    overflow: hidden;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+}
+
+
+
+.text {
+    color: $darkCharcoal;
+    font-feature-settings: 'clig'off, 'liga'off;
+    font-family: Poppins;
+    font-size: 0.875rem;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 1.25rem;
+}
+
+.light_text {
+    color: $greyText;
+    font-feature-settings: 'clig'off, 'liga'off;
+    font-family: Poppins;
+    font-size: 0.875rem;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 1.25rem;
+}
+
+.text_color {
+    color: $primary;
+    font-family: Poppins;
+    font-size: 0.87rem;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 1rem;
+    cursor: pointer;
+}

@@ -1,0 +1,88 @@
+@import '/src/themes/colors/colors.scss';
+@import '/src/themes/mixins/mixins.scss';
+@import '/src/themes/bootstrap/custom.scss';
+
+
+
+body {
+    @include md {
+        font-size: 16px !important;
+    }
+
+    @include lg {
+        font-size: 32px !important;
+    }
+}
+
+.wrapper {
+    height: 100%;
+
+    @include md {
+        overflow-y: hidden;
+    }
+}
+
+.cursor_pointer {
+    cursor: pointer;
+}
+
+.cursor_none {
+    cursor: default;
+}
+
+.title {
+    font-family: Poppins;
+    font-weight: 900 !important;
+    font-size: 2.375rem !important;
+    line-height: 2.85rem !important;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+::-webkit-scrollbar {
+    width: 0.5rem;
+}
+
+::-webkit-scrollbar-thumb {
+    border-radius: 0.25rem;
+    background-color: $primary !important;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: linear-gradient(135deg, $ultraLightTheme, $lightTheme, $ultraLightTheme);
+}
+
+::-webkit-scrollbar-track {
+    background: $ultraLightTheme;
+}
+
+// Common styles
+
+.w-35 {
+    width: 35%;
+}
+
+.h-80 {
+    height: 80%;
+}
+
+.w-90 {
+    width: 90%;
+}
+
+.mt-15 {
+    margin-top: 15%;
+}
+
+.h-20 {
+    height: 20%;
+}
+
+.mt-half {
+    margin-top: 0.2rem;
+}

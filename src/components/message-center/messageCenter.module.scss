@@ -1,0 +1,77 @@
+@import '/src/themes/colors/colors.scss';
+
+.heading {
+    color: $darkCharcoal;
+    font-feature-settings: 'clig'off, 'liga'off;
+    font-family: Poppins;
+    font-size: 1.25rem;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 2rem;
+
+}
+
+.circle {
+    width: 1.875rem;
+    height: 1.875rem;
+
+}
+
+.circle img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.message_icon {
+    font-size: 6rem;
+    color: $lightGray;
+}
+
+.start_conversation_text {
+    font-family: Poppins;
+    font-size: 0.75rem;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 1.25rem;
+    color: $lightGray;
+}
+
+.select_conversation_heading {
+    font-family: Poppins;
+    font-size: 1rem;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 1.5rem;
+    margin-top: 1rem;
+    color: $lightGray;
+}
+
+.chatBox_heading {
+    color: $darkCharcoal;
+    font-feature-settings: 'clig'off, 'liga'off;
+    font-family: Poppins;
+    font-size: 0.875rem;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 2rem;
+}
+
+.chatBox_text {
+    font-family: Poppins;
+    font-size: 0.75rem;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 1.25rem;
+    margin-top: 0.5rem;
+}
+
+.chatBox_timeDate {
+    font-family: Poppins;
+    font-size: 0.625rem;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 1.25rem;
+    margin-top: 0.5rem;
+    text-align: end;
+}

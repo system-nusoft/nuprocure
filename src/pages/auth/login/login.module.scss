@@ -1,0 +1,23 @@
+@import '../../../themes/colors/colors.scss';
+
+.signup_text {
+    color: $taleGreenText;
+    font-feature-settings: 'clig'off, 'liga'off;
+    font-family: Poppins;
+    font-size: 1rem;
+    font-style: normal;
+    font-weight: 600;
+    line-height: normal;
+}
+
+.margin_top {
+    margin-top: -1.5rem;
+}
+
+.login_field_width {
+    width: 30rem;
+}
+
+.login_btn_width {
+    width: 15rem;
+}

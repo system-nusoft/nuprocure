@@ -1,0 +1,45 @@
+@import '/src/themes/colors/colors.scss';
+
+
+
+.text {
+    font-family: Poppins;
+    font-size: 0.75rem;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 1.25rem;
+    overflow: hidden;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+}
+
+.notification_div {
+    height: 0.85rem;
+    position: absolute;
+    width: 0.85rem;
+    right: 1.5rem;
+    top: 0.5rem;
+    background: $notificationBg;
+
+    .text_styles {
+        font-size: 0.625rem;
+        font-family: Poppins;
+        font-style: normal;
+        font-weight: 600;
+        margin-left: 0.05rem;
+        line-height: 1rem;
+        color: $darkCharcoal;
+        margin-top: 0.1rem;
+    }
+}
+
+.non_active_text {
+    font-family: Poppins;
+    font-size: 0.7rem;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 1rem;
+    overflow: hidden;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+}

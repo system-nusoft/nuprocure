@@ -1,0 +1,34 @@
+@import '/src/themes/colors/colors.scss';
+
+
+.status_text_Active {
+font-family: Poppins;
+font-size: 0.7rem;
+font-style: normal;
+font-weight: 600;
+line-height: 1rem;
+color: $successText;
+
+}
+
+.status_text_In_Active {
+    font-family: Poppins;
+    font-size: 0.7rem;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 1rem;
+    color: $inActiveText;
+    
+    }
+
+    .status_text_Pending {
+        font-family: Poppins;
+        font-size: 0.7rem;
+        font-style: normal;
+        font-weight: 600;
+        line-height: 1rem;
+        color: $pendingText;
+        
+        }
+        
+    

@@ -1,0 +1,95 @@
+@import '/src/themes/colors/colors.scss';
+
+.help_div {
+    height: 1.5rem;
+    width: 1.5rem;
+    flex-shrink: 0;
+    background: $darkCharcoal;
+
+    .help_text {
+        color: #F27C44;
+    }
+}
+
+.custom_sider {
+    .sider_content {
+        display: flex;
+        flex-direction: column;
+        height: 90%;
+
+        .items_end {
+            margin-top: auto;
+        }
+    }
+
+
+}
+
+
+.heading_dashboard {
+    margin-top: 1rem;
+    font-size: 1.25rem;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 2rem;
+    font-family: Poppins;
+    font-feature-settings: 'clig'off, 'liga'off;
+    color: $secondary;
+
+}
+
+.heading {
+    color: $darkCharcoal;
+    font-feature-settings: 'clig'off, 'liga'off;
+    font-family: Poppins;
+    font-size: 1.25rem;
+    margin-top: 1rem;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 2rem;
+}
+
+.notification_div_collapsed {
+    position: absolute;
+    top: -0.1rem;
+    right: -0.8rem;
+    background-color: $notificationBg;
+    border-radius: 100%;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: $darkCharcoal;
+    height: 0.5rem;
+    width: 0.5rem;
+
+}
+
+.notification_div {
+    position: absolute;
+
+    right: -8.8rem;
+    background-color: $notificationBg;
+    border-radius: 100%;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: $darkCharcoal;
+    height: 0.5rem;
+    width: 0.5rem;
+
+
+    .text_styles {
+        font-size: 0.825rem;
+        font-family: Poppins;
+        font-style: normal;
+        font-weight: 600;
+        margin-left: 0.05rem;
+        line-height: 1rem;
+        color: $darkCharcoal;
+        text-overflow: ellipsis;
+        white-space: nowrap;
+
+    }
+}
+
+.gradient_primary {
+    background: $primaryGradient;
+}

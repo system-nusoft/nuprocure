@@ -1,0 +1,18 @@
+@import '/src/themes/colors/colors.scss';
+
+.form_title {
+    font-family: Poppins;
+    font-size: 0.75rem;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 1rem;
+    color: $darkDisabled
+}
+
+.remove_margin_top {
+    margin-top: -0.625rem,
+}
+
+.remove_margin_bottom {
+    margin-bottom: -0.625rem,
+}

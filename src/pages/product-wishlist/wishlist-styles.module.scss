@@ -1,0 +1,60 @@
+@import '/src/themes/colors/colors.scss';
+
+
+
+.heading_black {
+    margin-top: 1rem;
+    font-size: 1.25rem;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 2rem;
+    font-family: Poppins;
+    color: $darkCharcoal;
+}
+
+.no_item_heading {
+    color: $darkDisabled;
+    font-feature-settings: 'clig'off, 'liga'off;
+    /* Heading/Subdued */
+    font-family: Poppins;
+    font-size: 0.68rem;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 1rem;
+}
+
+.wishlist_heading {
+    color: $darkCharcoal;
+    font-feature-settings: 'clig'off, 'liga'off;
+    /* Heading/Small */
+    font-family: Poppins;
+    font-size: 1rem;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 1.5rem;
+    /* 150% */
+}
+
+.wishlist_desc {
+    color: $darkDisabled;
+    font-feature-settings: 'clig'off, 'liga'off;
+    /* Heading/Subdued */
+    font-family: Poppins;
+    font-size: 0.68rem;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 1rem;
+}
+
+
+.sub_category_heading {
+    background: $primaryGradient;
+    color: $white;
+    font-feature-settings: 'clig'off, 'liga'off;
+    /* Heading/Small */
+    font-family: Poppins;
+    font-size: 1rem;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 1.5rem;
+}
